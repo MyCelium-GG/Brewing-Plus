@@ -21,7 +21,7 @@ final class FabricClientSetup {
     static void start() {
         FabricNetworking.flushClient();
         HudElementRegistry.addLast(Identifier.fromNamespaceAndPath(BrewingPlusMod.ID, "stand_card"),
-                (gfx, tracker) -> StandCard.render(gfx));
+                StandCard::render);
         ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> StandClient.clear());
         ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
             if (!(screen instanceof BrewingStandScreen)) {

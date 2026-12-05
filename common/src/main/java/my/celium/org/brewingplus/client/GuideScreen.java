@@ -24,7 +24,7 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Checkbox;
 import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.components.EditBox;
-import net.minecraft.client.gui.screens.Screen;
+import my.celium.org.brewingplus.compat.CompatScreen;
 import net.minecraft.client.gui.screens.inventory.BrewingStandScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.player.LocalPlayer;
@@ -48,7 +48,7 @@ import net.minecraft.world.item.alchemy.Potion;
  * ({@link StandHint}). Opening it over the stand keeps the stand open, so
  * closing it returns there with the bottles in place. Client only.
  */
-public final class GuideScreen extends Screen {
+public final class GuideScreen extends CompatScreen {
     static final int MAX_W = 384;
     static final int MAX_H = 232;
     static final int PAD = 8;
@@ -730,8 +730,8 @@ public final class GuideScreen extends Screen {
 
     /** The world (dimmed and blurred as usual), then the grey window under the widgets. */
     @Override
-    public void extractBackground(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
-        super.extractBackground(gfx, mouseX, mouseY, a);
+    protected void extractBg(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
+        super.extractBg(gfx, mouseX, mouseY, a);
         VanillaUi.panel(gfx, px, py, pw, ph);
         VanillaUi.label(gfx, font, title.getString(), leftX(), py + 6, VanillaUi.LABEL, leftWidth());
         String source = Tr.s(data.source() == BrewingData.Source.WORLD ? "source.world" : "source.vanilla");
@@ -741,8 +741,8 @@ public final class GuideScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
-        super.extractRenderState(gfx, mouseX, mouseY, a);
+    protected void extract(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
+        extractWidgets(gfx, mouseX, mouseY, a);
         if (state.tab == Tab.POTIONS) {
             int x = leftX() + Math.max(54, formLabelWidth() + 10) + 6 + Checkbox.getBoxSize(font) + 4;
             VanillaUi.label(gfx, font, Tr.s("have_all"), x, filterY() + (Checkbox.getBoxSize(font) - 8) / 2,

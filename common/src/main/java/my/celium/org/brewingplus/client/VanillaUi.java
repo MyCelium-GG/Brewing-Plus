@@ -2,7 +2,7 @@ package my.celium.org.brewingplus.client;
 
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import my.celium.org.brewingplus.compat.Pipelines;
 import net.minecraft.resources.Identifier;
 
 /**
@@ -69,7 +69,7 @@ final class VanillaUi {
 
     /** An empty inventory slot, 18 x 18, from vanilla's own sprite. */
     static void slot(GuiGraphicsExtractor gfx, int x, int y) {
-        gfx.blitSprite(RenderPipelines.GUI_TEXTURED, SLOT, x, y, 18, 18);
+        gfx.blitSprite(Pipelines.TEXTURED, SLOT, x, y, 18, 18);
     }
 
     /** The creative inventory's scrollbar: a recessed 14 px track with the scroller in it. */
@@ -77,7 +77,7 @@ final class VanillaUi {
         inset(gfx, x, top, SCROLLER_W + 2, height, SLOT_FILL);
         int travel = height - 2 - SCROLLER_H;
         int y = top + 1 + (maxScroll <= 0 ? 0 : travel * scroll / maxScroll);
-        gfx.blitSprite(RenderPipelines.GUI_TEXTURED, maxScroll > 0 ? SCROLLER : SCROLLER_OFF, x + 1, y,
+        gfx.blitSprite(Pipelines.TEXTURED, maxScroll > 0 ? SCROLLER : SCROLLER_OFF, x + 1, y,
                 SCROLLER_W, SCROLLER_H);
     }
 

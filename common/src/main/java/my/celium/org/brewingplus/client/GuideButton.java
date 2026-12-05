@@ -6,7 +6,7 @@ import my.celium.org.brewingplus.BrewingPlusMod;
 import my.celium.org.client.MycelScreens;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.components.AbstractButton;
+import my.celium.org.brewingplus.compat.CompatButton;
 import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.narration.NarrationElementOutput;
 import net.minecraft.client.gui.screens.Screen;
@@ -25,7 +25,7 @@ import net.minecraft.world.item.alchemy.Potions;
  * initialises. Position comes from the screen's {@code leftPos}/
  * {@code topPos}/{@code imageWidth}, read reflectively. Client only.
  */
-public final class GuideButton extends AbstractButton {
+public final class GuideButton extends CompatButton {
     static final int SIZE = 18;
     static final int INSET = 4;
 
@@ -64,7 +64,7 @@ public final class GuideButton extends AbstractButton {
     }
 
     @Override
-    protected void extractContents(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
+    protected void extractButton(GuiGraphicsExtractor gfx, int mouseX, int mouseY, float a) {
         extractDefaultSprite(gfx);
         gfx.item(icon, getX() + 1, getY() + 1);
     }

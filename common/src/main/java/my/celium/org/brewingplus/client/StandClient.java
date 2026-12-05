@@ -1,5 +1,6 @@
 package my.celium.org.brewingplus.client;
 
+import my.celium.org.brewingplus.compat.ClientCompat;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -16,7 +17,6 @@ import my.celium.org.brewingplus.stand.StandPacket;
 import my.celium.org.util.ChatVoice;
 import my.celium.org.util.TextUtil;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.MutableComponent;
@@ -82,7 +82,7 @@ public final class StandClient {
             minecraft.player.sendSystemMessage(VOICE.note(next));
         }
         try {
-            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_CHIME, 1.6F));
+            minecraft.getSoundManager().play(ClientCompat.uiSound(SoundEvents.NOTE_BLOCK_CHIME, 1.6F));
         } catch (RuntimeException e) {
             // Sound is optional.
         }

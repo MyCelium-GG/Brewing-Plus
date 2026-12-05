@@ -1,5 +1,6 @@
 package my.celium.org.brewingplus.client;
 
+import net.minecraft.client.DeltaTracker;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -30,6 +31,15 @@ public final class StandCard {
 
     private StandCard() {
     }
+
+    /** HUD callback shape before 26.4 (with the frame timer). */
+
+    public static void render(GuiGraphicsExtractor gfx, DeltaTracker tracker) {
+
+        render(gfx);
+
+    }
+
 
     public static void render(GuiGraphicsExtractor gfx) {
         if (gfx == null) {

@@ -19,7 +19,7 @@ public final class ClientBrewingPlus {
         ScreenEvent.Init.Post.BUS.addListener(ClientBrewingPlus::onScreenInit);
         ContainerScreenEvent.Render.Foreground.BUS.addListener(ClientBrewingPlus::onContainerForeground);
         AddGuiOverlayLayersEvent.BUS.addListener(event -> event.getLayeredDraw().add(
-                Identifier.fromNamespaceAndPath(BrewingPlusMod.ID, "stand_card"), (gfx, tracker) -> StandCard.render(gfx)));
+                Identifier.fromNamespaceAndPath(BrewingPlusMod.ID, "stand_card"), StandCard::render));
         ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(event -> StandClient.clear());
     }
 
