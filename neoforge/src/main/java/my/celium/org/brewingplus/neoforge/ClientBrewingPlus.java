@@ -2,6 +2,7 @@ package my.celium.org.brewingplus.neoforge;
 
 import my.celium.org.brewingplus.client.StandCard;
 import my.celium.org.brewingplus.client.StandClient;
+import net.minecraft.client.Minecraft;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
 import my.celium.org.brewingplus.client.GuideButton;
@@ -28,6 +29,10 @@ public final class ClientBrewingPlus {
     }
 
     private static void onScreenForeground(ScreenEvent.Render.Foreground event) {
-        StandHint.render(event.getGuiGraphics(), event.getScreen(), event.getMouseX(), event.getMouseY());
+        // The mouse from Minecraft itself: NeoForge 26.4 dropped the event's own mouse position.
+        Minecraft minecraft = Minecraft.getInstance();
+        int mouseX = (int) minecraft.mouseHandler.getScaledXPos(minecraft.getWindow());
+        int mouseY = (int) minecraft.mouseHandler.getScaledYPos(minecraft.getWindow());
+        StandHint.render(event.getGuiGraphics(), event.getScreen(), mouseX, mouseY);
     }
 }
