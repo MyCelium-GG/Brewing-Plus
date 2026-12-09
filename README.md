@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/brewing-plus"><img src="https://img.shields.io/curseforge/dt/1756438?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/brewing-plus/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/brewing-plus/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-Fabric%2C%20Forge%2C%20NeoForge-1E88E5?style=flat-square" alt="Fabric, Forge, NeoForge">
   <img src="https://img.shields.io/badge/side-client%2C%20server%20optional-8E44AD?style=flat-square" alt="Client side, server optional">
   <img src="https://img.shields.io/badge/Java-25-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
@@ -55,4 +55,4 @@
 
 ![Install](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/install.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/install-box.svg" alt="Install it in your own game; put it on the server too for the ready message and the stand card there (in singleplayer they always work). Requires Mycel. Minecraft 26.1, 26.2 and 26.3 on Fabric, Forge and NeoForge, Java 25. On Fabric you also need Fabric API. Without Mycel the game still starts: the mod stays off and says so in chat." width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/main/docs/img/banners/install-box.svg" alt="Install it in your own game; put it on the server too for the ready message and the stand card there (in singleplayer they always work). Requires Mycel. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API. Without Mycel the game still starts: the mod stays off and says so in chat." width="100%">
