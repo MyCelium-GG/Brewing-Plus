@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/header.svg" alt="Brewing+" width="100%">
-</p>
+![Brewing+](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/brewing-plus"><img src="https://img.shields.io/curseforge/dt/1756438?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,46 +11,74 @@
   <a href="https://github.com/MyCelium-GG/Brewing-Plus/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Brewing-Plus?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/aedbcd01cd3b/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/brewingplus/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/about-the-mod.svg)
+![Looking at a brewing stand: 3 Water Bottles, brewing with Nether Wart, 59 brews of fuel left, next ingredient Golden Carrot](docs/img/page/stand-card.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/about.svg" alt="Brewing+ Click the potion button on the brewing stand to open a guide: every potion the world can brew, its full recipe from a water bottle, which ingredients you carry, and what each ingredient does. Track a potion and the stand shows the next ingredient to add. Walk away while it brews: Brewing+ tells you when your potions are ready." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Looking at a brewing stand: 3 Water Bottles, Brewing with Nether Wart 0:16, Fuel: 59 brews, Next for Splash Potion of Night Vision: Golden Carrot](https://wiki.mycelium-gg.org/brewingplus/img/stand-card.png?v=140)
+Nobody remembers every potion recipe. Brewing+ puts them where you need them: on the brewing stand. Pick a potion and it shows the whole way from a water bottle to the finished potion, which ingredients you already carry, and what to add next.
 
-![The guide](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/the-guide.svg)
+![The guide](docs/img/page/h-the-guide.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/the-guide-box.svg" alt="The button: A potion button sits in the brewing stand's corner. It opens the guide without closing the stand; Back to stand (or Esc) returns with the bottles still in place. Potions: Every potion the world's recipes make, drinkable, splash and lingering. Filter by bottle type, search by name or ingredient (carrot finds Night Vision), or tick Have all for what you can brew right now. Recipes: Pick " width="100%">
+Click the potion button on the brewing stand, no key needed. The guide lists every potion the game can brew, including splash and lingering ones.
 
-![The Brewing+ guide showing every step of Splash Potion of Night Vision](https://wiki.mycelium-gg.org/brewingplus/img/guide-splash-night-vision.png?v=140)
+Search for a potion or for an ingredient. Type "carrot" and it finds Night Vision. Turn on **Have all** to see only what you can brew right now with the things in your inventory.
 
-![Your potions are ready](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/your-potions-are-ready.svg)
+![The guide showing every step of a Splash Potion of Night Vision](docs/img/page/guide-splash-night-vision.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/your-potions-are-ready-box.svg" alt="The message: When a brew you started finishes, a chat line says what is ready and where the stand is, for example Ready: 3 x Awkward Potion, 14 blocks south. The next step: If you track a potion in the guide, a second line says what to add next, for example Next for Potion of Swiftness: Sugar (last step). Who gets it: Whoever last opened that stand, unless they are looking at it right now." width="100%">
+![Step by step](docs/img/page/h-step-by-step.png)
 
-![Chat: Ready: 3 x Awkward Potion, 14 blocks south. Next for Potion of Swiftness: Sugar (last step)](https://wiki.mycelium-gg.org/brewingplus/img/ready-chat.png?v=120)
+Track a potion and the brewing stand shows the next ingredient right in its slot, with how many steps are left. You put it in, wait, and the next one appears.
 
-![The stand card](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/the-stand-card.svg)
+![A tracked potion: the brewing stand shows the next ingredient and how many steps are left](docs/img/page/stand-hint-next.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/the-stand-card-box.svg" alt="Look at any brewing stand to see its bottles, what it is brewing and the time left, how many brews of fuel are left, and the tracked potion's next step. When it is not brewing, the card says why, for example when the ingredient does nothing to these bottles." width="100%">
+![Walk away while it brews](docs/img/page/h-walk-away-while-it-brews.png)
 
-![After the brew: 3 Awkward Potions, Not brewing: Nether Wart does nothing here, Fuel: 59 brews](https://wiki.mycelium-gg.org/brewingplus/img/stand-card-next.png?v=140)
+You don't have to stand there and wait. When your potions are done, a chat message tells you what's ready, where the stand is, and what comes next.
 
-![Where recipes come from](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/where-recipes-come-from.svg)
+Look at any brewing stand to see what's inside, how much time is left and how much fuel it has, without opening it.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/where-recipes-come-from-box.svg" alt="Singleplayer and LAN host: Read from the integrated server's recipe manager. Exact, datapacks and modded recipes included. Remote server: The vanilla recipes, minus any whose reagent the server rejects. Reagents the server accepts that no known recipe uses are listed with a ?." width="100%">
+![How to install](docs/img/page/h-how-to-install.png)
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/anonymous-stats.svg)
+Put Brewing+ and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. The guide runs in your own game and works on every server. The ready message and the look at the stand also need it on the server. In singleplayer everything works.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/anonymous-stats-box.svg" alt="Brewing+ sends anonymous stats (which potions get looked up and tracked, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats and shareErrors in config/mycel.json on servers." width="100%">
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/configuration.svg)
+![Settings](docs/img/page/h-settings.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Master switch; showButton, true, Show the guide button on the brewing stand; showStandHint, true, Ghost ingredient and next-step card while a potion is tracked; readyMessage, true, Chat line when your brew is ready, with the tracked potion's next step; standCard, true, Look at a brewing stand to see its bottles, time left and fuel; debug, false, Log recipe loading and routes" width="100%">
+The settings are in `config/brewingplus.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set brewingplus`.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/configuration-box.svg" alt="Reload live with /mycel reload brewingplus." width="100%">
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch. Set it to `false` and the button and stand hint disappear until you flip it back. |
+| `showButton` | `true` | Show the guide button on brewing stand screens. The button is added when the stand opens, so a change shows up the next time you open one. |
+| `showStandHint` | `true` | While a potion is tracked, show the ghost ingredient and the next-step card at the stand. Turn it off if you only want the guide. |
+| `readyMessage` | `true` | A chat line when a brew you started finishes, with the tracked potion's next step. See your potions are ready. |
+| `standCard` | `true` | Look at a brewing stand to see its bottles, time left and fuel. See the stand card. |
+| `debug` | `false` | Write recipe loading, guide clicks and filters to the game log (lines tagged `[debug]`). Handy when reporting a problem; leave it off otherwise. |
 
-![Install](https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/2f9a1ae9c6d6/docs/img/banners/install.svg)
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Brewing-Plus/main/docs/img/banners/install-box.svg" alt="Install it in your own game; put it on the server too for the ready message and the stand card there (in singleplayer they always work). Requires Mycel. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API. Without Mycel the game still starts: the mod stays off and says so in chat." width="100%">
+Brewing+ can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-brewingplus)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/brewingplus/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator"><img src="docs/img/page/b-anvil-cost-calculator.png" alt="Anvil Cost Calculator" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-librarians"><img src="docs/img/page/b-better-librarians.png" alt="Better Librarians" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/item-highlighter-mod"><img src="docs/img/page/b-itemhighlighter.png" alt="ItemHighlighter" height="45"></a>
+</p>
