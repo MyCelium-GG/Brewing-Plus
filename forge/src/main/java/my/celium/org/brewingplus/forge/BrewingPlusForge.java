@@ -15,7 +15,7 @@ import net.minecraftforge.fml.loading.FMLEnvironment;
  */
 @Mod("brewingplus")
 public final class BrewingPlusForge {
-    public BrewingPlusForge(@SuppressWarnings("unused") FMLJavaModLoadingContext context) {
+    public BrewingPlusForge(FMLJavaModLoadingContext context) {
         if (!ModList.isLoaded("mycel")) {
             MissingMycel.logOnce();
             PlayerEvent.PlayerLoggedInEvent.BUS.addListener(event -> {
@@ -28,6 +28,6 @@ public final class BrewingPlusForge {
             }
             return;
         }
-        ForgeSetup.start();
+        ForgeSetup.start(context);
     }
 }
