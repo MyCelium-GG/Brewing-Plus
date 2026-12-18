@@ -6,7 +6,11 @@ Brewing+ is versioned semantically (`MAJOR.MINOR.PATCH`).
 It runs on Minecraft 26.4 (Fabric only for now), 26.3, 26.2 and 26.1 (Fabric + Forge + NeoForge, Java 25) and requires
 [Mycel](https://github.com/MyCelium-GG/MyCel-Lib) (`my.celium.org`).
 
-## [Unreleased]
+## [1.5.4] - 2026-12-18
+
+### Changed
+- NeoForge and Forge: also for Minecraft 26.4.1.
+- Requires Mycel 1.9.2 or newer.
 
 ### Fixed
 - NeoForge 26.4: no more crash at startup on NeoForge 26.4.0.6-beta and newer (NeoForge renamed the HUD event the mod draws with).
